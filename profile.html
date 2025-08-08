@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Profile - Elon Musk</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #222;
+      color: white;
+      padding: 10px 20px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    nav .logo {
+      font-size: 1.5em;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .profile-container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .profile-container img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    .profile-container h2 {
+      margin-bottom: 10px;
+      font-size: 1.8em;
+    }
+    .profile-container p {
+      color: #555;
+      margin-bottom: 20px;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+    .profile-options {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.profile-options h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.option-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f4f4f4;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.option-box:hover {
+  background: #e8e8e8;
+}
+
+.tick-btn {
+  background: #ccc;
+  border: none;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tick-btn.active {
+  background: #4CAF50;
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">DeepHub AI</div>
+      <ul>
+        <li><a href="index.html">Latest</a></li>
+        <li><a href="virtual-brain.html">Virtual Brain</a></li>
+        <li><a href="circuit-brain.html">Circuit Brain</a></li>
+        <li><a href="dbot.html">DBot</a></li>
+        <li><a href="profile.html">Profile</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="profile-container">
+    <img src="images/elonmuskimg.jpg" alt="Elon Musk">
+    <h2>Elon Musk</h2>
+    <p>Entrepreneur, CEO of SpaceX and Tesla, founder of The Boring Company, Neuralink, and X.com (now X/Twitter).</p>
+    <p><strong>Email:</strong> elon@spacex.com</p>
+    <div class="profile-options">
+  <h3>Select Your Industry</h3>
+  <div class="option-box">
+    <span>Business</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+  <div class="option-box">
+    <span>Health</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+  <div class="option-box">
+    <span>Technology</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+
+  <h3>Select Your Role</h3>
+  <div class="option-box">
+    <span>Entrepreneur</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+  <div class="option-box">
+    <span>Developer</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+  <div class="option-box">
+    <span>Designer</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+
+  <h3>Select Your Interests</h3>
+  <div class="option-box">
+    <span>AI</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+  <div class="option-box">
+    <span>Space Exploration</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+  <div class="option-box">
+    <span>Robotics</span>
+    <button class="tick-btn">&#10003;</button>
+  </div>
+</div>
+
+<script>
+  // Toggle tick button active state
+  document.querySelectorAll('.tick-btn').forEach(button => {
+    button.addEventListener('click', () => {
+      button.classList.toggle('active');
+    });
+  });
+</script>
+
+  </div>
+
+  <footer>
+    <p>© 2025 DeephubAI</p>
+  </footer>
+</body>
+</html>
